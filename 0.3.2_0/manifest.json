@@ -1,0 +1,31 @@
+{
+   "name": "Mikan",
+   "version": "0.3.2",
+   "manifest_version": 3,
+   "description": "Enhance your mikanani.me experience",
+   "homepage_url": "https://mikanani.me",
+   "icons": {
+      "16": "./assets/icon16.png",
+      "32": "./assets/icon32.png",
+      "48": "./assets/icon48.png",
+      "128": "./assets/icon128.png"
+   },
+   "action": {
+      "default_icon": "./assets/icon128.png",
+      "default_popup": "./src/popup/index.html"
+   },
+   "background": {
+      "service_worker": "assets/background-CKggFhM8.js",
+      "type": "module"
+   },
+   "host_permissions": [ 
+      "*://*.mikanani.me/*", 
+      "*://mikanani.me/*" 
+   ],
+   "permissions": [
+      "storage",
+      "alarms"
+   ],
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAg+xLNmEoFAN5Hf0C54LEWvcXuG0W0ZpHuAXQ2xIc2NYYKg9J9SSPtPf+CZqdXbnYEU3bRsS+4Ao+LQPB9w8xLzKdVnsfpy08bfcO9XTkCUG369uiAikCGRWTC1j2Lq0e9xX9ukXNBWoiSkd4wtI6aficG01obHnpVbUZBTFcKoWPhh48TOmYddBN853waiaTU2BJtzImt/oxwqLaf2zaQXINXzRloTmpDT605JecrQJd/QqEldmxkF6ykKEzlZ0DOYW+v8mL1DjIaJXFCoI7/hIydhC9NMbn0yqer46qtuc6+6b1bZt4VIhouZPYb7dnlXiu9PQ0YZiL+g2C7AYRFwIDAQAB",
+   "update_url": "https://clients2.google.com/service/update2/crx"
+}
