@@ -1,8 +1,8 @@
-#  <img src=“https://mikanani.me/images/mikan-pic.png” alt="Mikan Project"> 蜜柑计划 - Mikan Project的[chrome插件](https://chrome.google.com/webstore/detail/mikan/igpgcpdedfdmfnmhociacnmaefbeeekj) 适配MV3版本-非官方
+#  <img src=https://mikanani.me/images/mikan-pic.png height=100> 蜜柑计划 - Mikan Project的[chrome插件](https://chrome.google.com/webstore/detail/mikan/igpgcpdedfdmfnmhociacnmaefbeeekj) 适配MV3版本-非官方
 ## 来源
 所有源码提取自chrome插件最后一版 `0.3.1`
 ## 安装方法
-1. 在本项目的 [Release]() 页面下载压缩包
+1. 在本项目的 [Release](https://github.com/ysyl-re/mikan-chrome-extensions-mv3/releases/tag/v0.3.2) 页面下载压缩包
 2. 解压到本地文件夹并记住此路径
 3. 打开chrome浏览器，进入扩展页面(chrome://extensions)
 4. 开启右上角的"开发者模式"
